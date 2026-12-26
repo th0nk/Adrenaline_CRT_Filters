@@ -6,11 +6,16 @@ A fork of [isage/Adrenaline](https://github.com/isage/Adrenaline) that adds CRT 
 
 Select them in the Adrenaline menu under **Settings > Graphics Filtering**.
 
-| Filter | What it does | Cost |
+| Filter | What it does | Performance impact |
 |---|---|---|
 | **CRT Lite** | Scanlines with simple horizontal smoothing. Needs **Smooth Graphics** enabled. | Low |
 | **CRT Full** | Scanlines with cubic horizontal filtering. | Medium |
 | **Hyllian Lite** | Two-pass port of CRT-Hyllian: cubic filter with anti-ringing, color-dependent beam, gamma and magenta/green mask. | High |
+| **Hyllian Lite Color** | Hyllian Lite with more saturation and a warmer tone. | High, slightly above Hyllian Lite |
+| **Hyllian Lite Glow** | Hyllian Lite with a soft horizontal glow. | High, above Hyllian Lite |
+| **Hyllian Lite Both** | Hyllian Lite with both color grading and glow. | Highest of all presets |
+
+The Color and Glow extras are lightweight approximations, not the LUT and glow passes of the original CRT-Hyllian presets.
 
 ## Screenshots
 
@@ -61,8 +66,8 @@ Captured on the Vita at 960x544. Click an image to see it at full size: scaling 
 ## Known issues
 
 - Based on the Adrenaline **8.1.0 development** branch, so expect possible instability.
-- Hyllian Lite may still show some screen tearing.
-- Minimizing to the Vita home screen may stutter with the heavier filters.
+- The Hyllian Lite presets may still show some slight screen tearing in some areas, more so with **Both**.
+- Minimizing to the Vita home screen may stutter and visual artifacts with the heavier filters.
 - Minor visual artifacts may appear when resuming with CRT filters.
 - PS1 scanlines in all CRT filters are tuned for **Screen Scale Y = 1.265** (PS1). Other values may look uneven.
 - Tested on a single OLED PS Vita.
@@ -71,10 +76,9 @@ Captured on the Vita at 960x544. Click an image to see it at full size: scaling 
 
 You need a PS Vita that already runs Adrenaline 8. **Back up** `ux0:app/PSPEMUCFW/sce_module` first.
 
-1. Download the .zip from the Releases
-2. Transer the files to your vita
-3. Copy **all files** inside `sce_module` to `ux0:app/PSPEMUCFW/sce_module`.
-4. Reboot the Vita.
+1. Download the `.zip` from the Releases page.
+2. Extract it to `ux0:app/PSPEMUCFW/sce_module` .
+3. Reboot the Vita.
 
 
 
