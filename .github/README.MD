@@ -11,7 +11,7 @@ Select them in the Adrenaline menu under **Settings > Graphics Filtering**.
 | **CRT Lite** | Scanlines with simple horizontal smoothing. Needs **Smooth Graphics** enabled. | Low |
 | **CRT Full** | Scanlines with cubic horizontal filtering. | Medium |
 | **Hyllian Lite** | Two-pass port of CRT-Hyllian: cubic filter with anti-ringing, color-dependent beam, gamma and magenta/green mask. | High |
-| **Hyllian Lite Color** | Hyllian Lite with more saturation and a warmer tone. | High, slightly above Hyllian Lite |
+| **Hyllian Lite Color** | Hyllian Lite with more saturation and a warmer tone. | High, about the same as Hyllian Lite |
 | **Hyllian Lite Glow** | Hyllian Lite with a soft horizontal glow. | High, above Hyllian Lite |
 | **Hyllian Lite Both** | Hyllian Lite with both color grading and glow. | Highest of all presets |
 
