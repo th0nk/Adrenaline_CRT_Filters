@@ -71,12 +71,12 @@ Captured on the Vita at 960x544. Click an image to see it at full size: scaling 
 
 You need a PS Vita that already runs Adrenaline 8. **Back up** `ux0:app/PSPEMUCFW/sce_module` first.
 
-1. Download the `.vpk` from the Releases page or from the latest successful build in **Actions**.
-2. Open the `.vpk` as a zip file.
+1. Download the .zip from the Releases
+2. Transer the files to your vita
 3. Copy **all files** inside `sce_module` to `ux0:app/PSPEMUCFW/sce_module`.
 4. Reboot the Vita.
 
-Do not install the VPK over an existing setup, as this may remove the PSP firmware files. An official Adrenaline update will replace these filters.
+
 
 ## Shader sources
 
