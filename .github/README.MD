@@ -12,6 +12,52 @@ Select them in the Adrenaline menu under **Settings > Graphics Filtering**.
 | **CRT Full** | Scanlines with cubic horizontal filtering. | Medium |
 | **Hyllian Lite** | Two-pass port of CRT-Hyllian: cubic filter with anti-ringing, color-dependent beam, gamma and magenta/green mask. | High |
 
+## Screenshots
+
+Captured on the Vita at 960x544. Click an image to see it at full size: scaling it down changes the apparent colors of the magenta/green mask.
+
+### Final Fantasy VII (PS1)
+
+**Bilinear**
+
+![Final Fantasy VII (PS1) with Bilinear](screenshots/ff7_bilinear.png)
+
+**CRT Full**
+
+![Final Fantasy VII (PS1) with CRT Full](screenshots/ff7_crtfull.png)
+
+**Hyllian Lite**
+
+![Final Fantasy VII (PS1) with Hyllian Lite](screenshots/ff7_hyllian.png)
+
+### Persona (PS1)
+
+**Bilinear**
+
+![Persona (PS1) with Bilinear](screenshots/p1_bilinear.png)
+
+**CRT Full**
+
+![Persona (PS1) with CRT Full](screenshots/p1_crtfull.png)
+
+**Hyllian Lite**
+
+![Persona (PS1) with Hyllian Lite](screenshots/p1_hyllian.png)
+
+### Persona 3 Portable (PSP)
+
+**Bilinear**
+
+![Persona 3 Portable (PSP) with Bilinear](screenshots/p3_bilinear.png)
+
+**CRT Full**
+
+![Persona 3 Portable (PSP) with CRT Full](screenshots/p3_crtfull.png)
+
+**Hyllian Lite**
+
+![Persona 3 Portable (PSP) with Hyllian Lite](screenshots/p3_hyllian.png)
+
 ## Known issues
 
 - Based on the Adrenaline **8.1.0 development** branch, so expect possible instability.
